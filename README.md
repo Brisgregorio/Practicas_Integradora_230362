@@ -28,7 +28,6 @@ Las actividades documentan el uso de herramientas, metodologías y tecnologías 
 | 02 | [Boceto de Arquitectura con Archify](./Practica02/README.md) | Instalación y configuración de Archify con interacción mediante Codex CLI. Se generó un diagrama arquitectónico interactivo que representa la aplicación móvil, autenticación, API, bases de datos, mapas, infraestructura de desarrollo, flujos principales y límites de confianza. | 24 | Completada ✅ |
 | 06 | [Diagrama de navegación y 24 sketches de Netflix](./Practica06/README.md) | Diseño de un diagrama de navegación y 24 sketches de pantallas para una aplicación móvil inspirada en Netflix. Incluye la representación visual de las interfaces, los colores y el estilo de la plataforma, así como los flujos de navegación de dos roles de usuario. Se integraron los cambios mediante Git y GitHub. | 20 | Completada ✅ |
 
-> **Nota:** Los números de firmas de las prácticas 01, 02 y 03 corresponden a los datos registrados previamente. Los valores de las prácticas 04, 05 y 06 deben completarse cuando se confirmen las firmas correspondientes.
 
 ## Tecnologías y herramientas utilizadas
 

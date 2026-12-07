@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#574476">
+  <meta name="description" content="Portafolio de aprendizaje y evidencias del 2° NEXT UTXJ, Congreso Internacional 2026.">
+  <title>Mi experiencia en NEXT UTXJ 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="NEXT UTXJ, inicio"><img src="assets/img/logo-congreso.jpg" alt="Logotipo oficial del 2° NEXT UTXJ"><span>NEXT <b>UTXJ</b><small>CONGRESO INTERNACIONAL · 2026</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">☰</button>
+    <nav id="main-nav" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#recorrido">Línea del tiempo</a><a href="#evidencias">Evidencias</a></nav>
+    <button class="print-button" type="button" id="print-page"><span aria-hidden="true">↧</span> Guardar / imprimir</button>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="hero-image" role="img" aria-label="Cartel oficial del congreso"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light">23 — 27 NOVIEMBRE · XICOTEPEC DE JUÁREZ</p>
+        <h1>Mi experiencia<br>en <em>NEXT UTXJ 2026</em></h1>
+        <p class="hero-lede">Una experiencia de aprendizaje, innovación y crecimiento profesional.</p>
+        <div class="hero-meta"><span>2° Congreso Internacional</span><span>Universidad Tecnológica de Xicotepec de Juárez</span></div>
+        <a class="button button-light" href="#recorrido">Explorar mi experiencia <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-mark"><span>IDEAS EN MOVIMIENTO</span><span class="mark-line"></span><span>MENTES EN EVOLUCIÓN</span></div>
+    </section>
+
+    <section class="student-section section-wrap reveal" aria-labelledby="student-title">
+      <div class="section-kicker">PORTAFOLIO ACADÉMICO <span>01 / PRESENTACIÓN</span></div>
+      <div class="student-card">
+        <div class="student-intro"><div class="avatar" aria-hidden="true">✳</div><div><p class="eyebrow">QUIÉN SOY</p><h2 id="student-title">Mi perfil académico</h2><p>Un espacio para documentar lo que viví, aprendí y quiero llevar a la práctica.</p></div></div>
+        <dl class="student-data">
+          <div><dt>Nombre</dt><dd contenteditable="true" data-placeholder="Escribe tu nombre">Brisa Nallely Garcia Gregorio</dd></div>
+          <div><dt>Carrera</dt><dd contenteditable="true" data-placeholder="Escribe tu carrera">Ingeniería en Desarrollo y Gestión de Software</dd></div>
+          <div><dt>Universidad</dt><dd contenteditable="true" data-placeholder="Escribe tu universidad">Universidad Tecnológica de Xicotepec de Juárez</dd></div>
+          <div><dt>Grupo</dt><dd contenteditable="true" data-placeholder="Escribe tu grupo">A</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="recorrido">
+      <div class="section-wrap">
+        <div class="section-kicker">RECORRIDO COMPLETO · 23 — 27 NOVIEMBRE <span>02 / RECORRIDO</span></div>
+        <div class="section-heading"><div><p class="eyebrow">CINCO DÍAS DE IDEAS</p><h2>Mi línea del tiempo</h2></div><p>Todos los acontecimientos del congreso, en orden cronológico. Desplázate para recorrer cada fecha y sesión.</p></div>
+        <div class="timeline" id="timeline"></div>
+        <p class="edit-note"><span aria-hidden="true">✳</span> Las reflexiones de cada ficha son borradores personales editables; revísalas según tu experiencia.</p>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="evidencias">
+      <div class="section-kicker">MOMENTOS Y MATERIALES <span>03 / EVIDENCIAS</span></div>
+      <div class="section-heading"><div><p class="eyebrow">REGISTRO VISUAL</p><h2>Galería de evidencias</h2></div><p>Fotografías, capturas y materiales disponibles. Abre una imagen para verla con más detalle.</p></div>
+      <div class="gallery-filters" role="group" aria-label="Filtrar evidencias"><button class="filter-chip active" data-filter="all">Todas las evidencias <span id="count-all"></span></button><button class="filter-chip" data-filter="virtual">Conferencias virtuales</button><button class="filter-chip" data-filter="evento">Fotografías del evento</button><button class="filter-chip" data-filter="talleres">Talleres</button><button class="filter-chip" data-filter="ponentes">Ponentes</button></div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><a class="footer-brand" href="#inicio"><img src="assets/img/logo-congreso.jpg" alt="Logotipo NEXT UTXJ"></a><div><p class="eyebrow">2° NEXT UTXJ · CONGRESO INTERNACIONAL 2026</p><p>Universidad Tecnológica de Xicotepec de Juárez</p><strong>Las ideas se transforman en oportunidades<br>cuando las llevamos a la práctica.</strong></div><a class="back-top" href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><span>23 — 27 NOVIEMBRE 2026</span><span>IDEAS EN MOVIMIENTO, MENTES EN EVOLUCIÓN</span></div></footer>
+
+  <dialog class="reflection-modal" id="reflection-modal" aria-labelledby="modal-title"><button class="modal-close" aria-label="Cerrar reflexión">×</button><p class="eyebrow" id="modal-date"></p><h2 id="modal-title">Reflexión de la actividad</h2><div id="modal-body"></div></dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Visor de evidencias"><button class="lightbox-close" aria-label="Cerrar">×</button><button class="lightbox-prev" aria-label="Imagen anterior">‹</button><figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button class="lightbox-next" aria-label="Imagen siguiente">›</button><span class="lightbox-count" id="lightbox-count"></span></dialog>
+</body>
+</html>
