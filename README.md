@@ -27,7 +27,7 @@ Las actividades documentan el uso de herramientas, metodologías y tecnologías 
 | 01 | Metodología de evaluación de la materia | Revisión de los criterios y la forma de evaluación de la materia durante el cuatrimestre. | 05 | Completada ✅ |
 | 02 | [Boceto de Arquitectura con Archify](./Practica02/README.md) | Instalación y configuración de Archify con interacción mediante Codex CLI. Se generó un diagrama arquitectónico interactivo que representa la aplicación móvil, autenticación, API, bases de datos, mapas, infraestructura de desarrollo, flujos principales y límites de confianza. | 24 | Completada ✅ |
 | 06 | [Diagrama de navegación y 24 sketches de Netflix](./Practica06/README.md) | Diseño de un diagrama de navegación y 24 sketches de pantallas para una aplicación móvil inspirada en Netflix. Incluye la representación visual de las interfaces, los colores y el estilo de la plataforma, así como los flujos de navegación de dos roles de usuario. Se integraron los cambios mediante Git y GitHub. | 20 | Completada ✅ |
-
+| 07 | [Línea del tiempo](./LineadelTiempo/README.md) | Elaboración de una línea del tiempo cronológica que presenta los acontecimientos organizados por fechas, integrando fotografías, información histórica y un diseño visual interactivo. | Examen | Completada ✅ |
 
 ## Tecnologías y herramientas utilizadas
 
